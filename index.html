@@ -1,0 +1,126 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="description" content="Портфолио Матвея Сотникова — разработчик, Go, HTML, CSS, JavaScript" />
+  <title>Матвей Сотников — разработчик</title>
+  <link rel="stylesheet" href="css/style.css" />
+</head>
+<body>
+
+  <header class="header">
+    <nav class="nav container">
+      <div class="nav__logo">
+        Матвей Сотников
+      </div>
+
+      <ul class="nav__menu">
+        <li><a href="#about">Обо мне</a></li>
+        <li><a href="#stack">Стек</a></li>
+        <li><a href="#education">Образование</a></li>
+        <li><a href="#hobbies">Хобби</a></li>
+        <li><a href="#contacts">Контакты</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <main>
+
+    <section id="about" class="section section--about">
+      <div class="container">
+        <h1 class="section__title">Матвей Сотников</h1>
+        <h2 class="section__subtitle">Разработчик</h2>
+
+        <p class="section__text">
+          Я разработчик, специализирующийся на backend и frontend-разработке.
+          Работаю с Go, HTML, CSS и JavaScript.
+        </p>
+      </div>
+    </section>
+
+    <section id="stack" class="section section--stack">
+      <div class="container">
+        <h2 class="section__title">Технологический стек</h2>
+
+        <div class="stack-carousel">
+          <button class="stack-carousel__btn stack-carousel__btn--prev" aria-label="Предыдущий элемент">
+            ←
+          </button>
+
+          <div class="stack-carousel__viewport">
+            <ul class="stack-carousel__track">
+              <li class="stack-card">Go</li>
+              <li class="stack-card">HTML</li>
+              <li class="stack-card">CSS</li>
+              <li class="stack-card">JavaScript</li>
+              <li class="stack-card">Python</li>
+              <li class="stack-card">QGIS</li>
+              <li class="stack-card">SQL</li>
+            </ul>
+          </div>
+
+          <button class="stack-carousel__btn stack-carousel__btn--next" aria-label="Следующий элемент">
+            →
+          </button>
+        </div>
+      </div>
+    </section>
+
+
+    <section id="education" class="section section--education">
+      <div class="container">
+        <h2 class="section__title">Образование</h2>
+
+        <article class="education-item">
+          <h3 class="education-item__title">
+            МИРЭА — Российский технологический университет
+          </h3>
+          <p class="education-item__speciality">
+            09.03.02 — Информационные системы и технологии
+          </p>
+          <p class="education-item__years">
+            2021 — 2025
+          </p>
+        </article>
+      </div>
+    </section>
+
+    <section id="hobbies" class="section section--hobbies">
+      <div class="container">
+        <h2 class="section__title">Хобби и интересы</h2>
+
+        <ul class="hobbies-list">
+          <li class="hobby-card">Программирование</li>
+          <li class="hobby-card">Изучение английского</li>
+          <li class="hobby-card">Классное хобби 3</li>
+        </ul>
+      </div>
+    </section>
+
+    <section id="contacts" class="section section--contacts">
+      <div class="container">
+        <h2 class="section__title">Контакты</h2>
+
+        <ul class="contacts-list">
+          <li>
+            GitHub:
+            <a href="https://github.com/MatveySotnikov" target="_blank" rel="noopener noreferrer">
+              github.com/MatveySotnikov
+            </a>
+          </li>
+        </ul>
+      </div>
+    </section>
+
+  </main>
+
+  <footer class="footer">
+    <div class="container">
+      <p>2025 Матвей Сотников</p>
+    </div>
+  </footer>
+
+  <script src="js/main.js"></script>
+</body>
+</html>
